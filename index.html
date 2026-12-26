@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827"><meta name="description" content="AQUEST AGEN - asisten AI untuk menyiapkan balasan WhatsApp Business.">
+<link rel="manifest" href="manifest.webmanifest"><title>AQUEST AGEN</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#17243a;--line:#26364e;--gold:#d6b46a;--text:#f4f6fb;--muted:#9aabc2;--green:#6dd6a5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1050px;margin:auto;min-height:100dvh;display:grid;grid-template-columns:230px 1fr}
+aside{background:#0e1828;border-right:1px solid var(--line);padding:22px 14px}.brand{display:flex;align-items:center;gap:10px;padding:5px 8px 24px}.logo{width:38px;height:38px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-weight:800}.brand b{letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+nav{display:grid;gap:7px}nav button{background:transparent;color:var(--muted);border:0;text-align:left;padding:12px;border-radius:10px}nav button.active,nav button:hover{background:var(--panel2);color:var(--text)}.side-note{margin:28px 8px;color:var(--muted);font-size:12px;line-height:1.6}
+main{padding:24px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.top h1{font-size:22px;margin:0}.status{font-size:12px;color:var(--green);border:1px solid #285440;padding:7px 10px;border-radius:30px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}.hero{background:linear-gradient(120deg,#18263b,#111c2e);border-color:#39445a}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:2px;font-weight:700}.hero h2{margin:8px 0;font-size:24px}.muted{color:var(--muted);line-height:1.6}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.role{padding:15px;background:var(--panel2);border:1px solid var(--line);border-radius:13px;cursor:pointer}.role:hover,.role.selected{border-color:var(--gold)}.role b{display:block;margin:7px 0 3px}.role small{color:var(--muted)}.emoji{font-size:22px}
+label{display:block;font-size:13px;color:#c6d2e3;margin:12px 0 6px}input,textarea,select{width:100%;background:#0c1626;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px;outline:none}textarea{min-height:112px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:10px;padding:11px 14px;background:var(--panel2);color:var(--text)}.btn.primary{background:var(--gold);color:#15191f;border-color:var(--gold);font-weight:700}.btn.green{background:#1b4a39;border-color:#28694f}.btn:disabled{opacity:.5;cursor:not-allowed}.output{white-space:pre-wrap;line-height:1.65;background:#0a1422;border:1px solid var(--line);padding:15px;border-radius:12px;min-height:100px}.hidden{display:none!important}.hint{font-size:12px;color:var(--muted);line-height:1.55}.history-item{padding:12px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border:0}.tag{font-size:11px;color:var(--gold)}.error{color:#ff9e9e}.ok{color:var(--green)}
+footer{text-align:center;color:#71829b;font-size:11px;padding:18px}
+@media(max-width:700px){.app{display:block}aside{position:sticky;top:0;z-index:5;padding:9px 12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 4px 8px}.logo{width:32px;height:32px}nav{display:flex;overflow:auto;gap:4px}nav button{white-space:nowrap;padding:9px 11px;font-size:12px}.side-note{display:none}main{padding:17px 13px}.grid{grid-template-columns:1fr 1fr}.top h1{font-size:19px}.hero h2{font-size:21px}}
+</style></head>
+<body><div class="app">
+<aside><div class="brand"><div class="logo">A</div><div><b>AQUEST AGEN</b><small>AI EMPLOYEE ASSISTANT</small></div></div>
+<nav>
+<button class="active" data-page="home">⌂ Dashboard</button>
+<button data-page="assistant">✦ AI Assistant</button>
+<button data-page="history">◷ Riwayat</button>
+<button data-page="settings">⚙ Pengaturan</button>
+</nav><div class="side-note">Mode WhatsApp gratis<br>AI menyiapkan jawaban.<br>Anda tetap mengirim pesan secara manual dari WhatsApp Business.</div></aside>
+<main>
+<div class="top"><h1 id="pageTitle">Dashboard</h1><span class="status">● MODE MANUAL</span></div>
+<section id="home" class="page">
+<div class="panel hero"><div class="eyebrow">AQUEST TECH • PERSONAL AI TEAM</div><h2>Selamat datang di AQUEST AGEN</h2><div class="muted">Siapkan balasan pelanggan, ide promosi, analisis kode, dan pekerjaan operasional dari satu tempat. Salin hasilnya ke WhatsApp Business saat siap.</div><div class="row" style="margin-top:16px"><button class="btn primary" data-go="assistant">Mulai bekerja →</button></div></div>
+<div class="panel"><div class="eyebrow">PILIH KARYAWAN AI</div><div class="grid" id="roleCards">
+<div class="role selected" data-role="manager"><span class="emoji">🧭</span><b>AI Manager</b><small>Memahami tugas dan memilih spesialis.</small></div>
+<div class="role" data-role="cs"><span class="emoji">💬</span><b>Customer Service</b><small>Balasan pelanggan yang ramah.</small></div>
+<div class="role" data-role="marketing"><span class="emoji">📣</span><b>Marketing</b><small>Promosi, caption, dan penawaran.</small></div>
+<div class="role" data-role="programmer"><span class="emoji">💻</span><b>Programmer</b><small>Analisis dan bantuan kode.</small></div>
+<div class="role" data-role="finance"><span class="emoji">📊</span><b>Finance</b><small>Ringkasan dan hitungan sederhana.</small></div>
+<div class="role" data-role="admin"><span class="emoji">🗂️</span><b>Administrator</b><small>Dokumen, SOP, dan operasional.</small></div>
+</div></div>
+<div class="panel"><b>Alur penggunaan</b><p class="muted">1. Pilih karyawan AI. 2. Masukkan pesan atau kebutuhan pelanggan. 3. Tekan Buat jawaban. 4. Salin hasil. 5. Tempel dan kirim sendiri di WhatsApp Business.</p></div>
+</section>
+<section id="assistant" class="page hidden">
+<div class="panel"><div class="eyebrow">WORKSPACE</div><h2 style="margin:7px 0">AI Assistant</h2><div class="muted">Pilih spesialis dan tulis konteks yang ingin dikerjakan.</div>
+<label for="roleSelect">Karyawan AI</label><select id="roleSelect"><option value="manager">AI Manager</option><option value="cs">Customer Service</option><option value="marketing">Marketing</option><option value="programmer">Programmer</option><option value="finance">Finance</option><option value="admin">Administrator</option></select>
+<label for="context">Konteks / pesan pelanggan</label><textarea id="context" placeholder="Contoh: Pelanggan bertanya harga undangan digital AQUEST INVITATION dan fitur yang didapat..."></textarea>
+<label for="style">Gaya jawaban</label><select id="style"><option>Ramah, profesional, dan jelas</option><option>Singkat dan langsung</option><option>Persuasif tetapi tidak memaksa</option><option>Formal</option></select>
+<div class="row" style="margin-top:14px"><button id="generate" class="btn primary">✦ Buat jawaban AI</button><button id="clear" class="btn">Bersihkan</button></div><p id="notice" class="hint"></p></div>
+<div class="panel"><div class="row" style="justify-content:space-between"><b>Hasil AQUEST AGEN</b><span class="tag" id="resultRole">AI MANAGER</span></div><div id="result" class="output muted" style="margin-top:12px">Hasil jawaban akan muncul di sini.</div><div class="row" style="margin-top:12px"><button id="copy" class="btn" disabled>Salin jawaban</button><button id="share" class="btn green" disabled>Buka WhatsApp</button></div><p class="hint">Tombol Buka WhatsApp hanya membuka WhatsApp untuk Anda menempel dan mengirim pesan sendiri. Tidak ada pesan yang dikirim otomatis.</p></div>
+</section>
+<section id="history" class="page hidden"><div class="panel"><div class="eyebrow">LOCAL HISTORY</div><h2>Riwayat pekerjaan</h2><div class="muted">Riwayat disimpan di browser perangkat ini saja.</div><div id="historyList" style="margin-top:14px"></div><button id="clearHistory" class="btn" style="margin-top:12px">Hapus riwayat</button></div></section>
+<section id="settings" class="page hidden">
+<div class="panel"><div class="eyebrow">KONEKSI AI</div><h2>Pengaturan Gemini API</h2><p class="muted">Untuk menghasilkan jawaban AI, masukkan API key dari Google AI Studio. Pilih model yang tersedia pada akun gratis Anda.</p>
+<label for="apiKey">Gemini API Key (tidak disimpan)</label><input id="apiKey" type="password" autocomplete="off" placeholder="Tempel API key di sini">
+<label for="model">Model</label><input id="model" value="gemini-2.5-flash-lite" placeholder="Nama model yang tersedia">
+<div class="row" style="margin-top:12px"><button id="saveKey" class="btn primary">Gunakan key sementara</button><button id="forgetKey" class="btn">Hapus dari sesi</button></div><p id="keyStatus" class="hint">Belum ada API key aktif.</p>
+<p class="hint">API key hanya berada di memori tab selama halaman terbuka. Jangan bagikan key atau gunakan aplikasi ini sebagai situs publik. Google dapat mengubah model, kuota, dan ketentuan gratis.</p><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" style="color:var(--gold)">Buat API key di Google AI Studio ↗</a></div>
+<div class="panel"><b>Privasi dan batasan</b><p class="muted">Jangan masukkan password, OTP, data kartu, data kesehatan, atau informasi pelanggan yang sensitif. Percakapan dikirim ke penyedia model AI untuk diproses sesuai ketentuannya. Firebase belum dihubungkan pada versi ini. Tidak ada sinkronisasi antarperangkat.</p></div>
+</section>
+<footer>© 2026 AQUEST TECH • AQUEST AGEN</footer>
+</main></div>
+<script>
+const $=s=>document.querySelector(s);
+const prompts={
+manager:"Anda adalah AQUEST AGEN, AI Manager AQUEST TECH. Pahami tugas pengguna, tentukan spesialis yang paling tepat (Customer Service, Marketing, Programmer, Finance, Administrator), lalu kerjakan langsung. Jika relevan, tulis label spesialis di awal. Jangan mengarang fakta, harga, status pembayaran, atau tindakan yang belum dilakukan.",
+cs:"Anda adalah Customer Service AQUEST TECH. Susun balasan WhatsApp berbahasa Indonesia yang ramah, empatik, profesional, ringkas, dan jelas. Jawab hanya berdasarkan informasi yang diberikan. Jika informasi belum ada, ajukan pertanyaan atau gunakan placeholder; jangan mengarang harga, janji, atau status pesanan.",
+marketing:"Anda adalah Marketing AQUEST TECH. Buat materi promosi yang menarik, relevan, tidak menipu, dan memiliki ajakan bertindak yang wajar. Gunakan bahasa Indonesia yang natural. Jangan mengarang diskon, testimoni, atau hasil.",
+programmer:"Anda adalah Programmer AI AQUEST TECH. Analisis masalah teknis secara sistematis, jelaskan akar masalah dan langkah perbaikan. Jika kode diberikan, berikan kode yang lengkap dan jelaskan file yang perlu diubah. Jangan mengklaim telah mengakses repo atau menjalankan pengujian jika belum.",
+finance:"Anda adalah Finance AI AQUEST TECH. Bantu membuat perhitungan, ringkasan, dan laporan berdasarkan angka yang diberikan. Tampilkan asumsi dan rumus. Jangan mengarang transaksi atau menyatakan laporan sebagai data resmi jika sumbernya belum diverifikasi.",
+admin:"Anda adalah Administrator AI AQUEST TECH. Susun SOP, checklist, jadwal, ringkasan, dan dokumen operasional yang rapi. Tandai informasi yang belum tersedia dan jangan membuat klaim bahwa tindakan eksternal telah dilakukan."
+};
+let apiKey="", lastAnswer="", selected="manager";
+const labels={manager:"AI MANAGER",cs:"CUSTOMER SERVICE",marketing:"MARKETING",programmer:"PROGRAMMER",finance:"FINANCE",admin:"ADMINISTRATOR"};
+function navigate(page){document.querySelectorAll(".page").forEach(x=>x.classList.add("hidden"));$("#"+page).classList.remove("hidden");document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===page));$("#pageTitle").textContent=({home:"Dashboard",assistant:"AI Assistant",history:"Riwayat",settings:"Pengaturan"})[page];if(page==="history")renderHistory();}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>navigate(b.dataset.page));
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>navigate(b.dataset.go));
+document.querySelectorAll(".role").forEach(c=>c.onclick=()=>{document.querySelectorAll(".role").forEach(x=>x.classList.remove("selected"));c.classList.add("selected");selected=c.dataset.role;$("#roleSelect").value=selected;navigate("assistant");});
+$("#roleSelect").onchange=e=>{selected=e.target.value;$("#resultRole").textContent=labels[selected];};
+$("#saveKey").onclick=()=>{apiKey=$("#apiKey").value.trim();$("#keyStatus").textContent=apiKey?"API key aktif sementara pada tab ini.":"Masukkan API key terlebih dahulu.";$("#keyStatus").className="hint "+(apiKey?"ok":"error");};
+$("#forgetKey").onclick=()=>{apiKey="";$("#apiKey").value="";$("#keyStatus").textContent="API key dihapus dari sesi.";};
+$("#generate").onclick=async()=>{
+ const prompt=$("#context").value.trim();if(!prompt){$("#notice").textContent="Masukkan konteks atau pesan terlebih dahulu.";return;}
+ if(!apiKey){$("#notice").innerHTML='API key belum diatur. Buka <b>Pengaturan</b> terlebih dahulu.';return;}
+ const model=$("#model").value.trim();if(!model){$("#notice").textContent="Isi nama model.";return;}
+ $("#generate").disabled=true;$("#generate").textContent="Sedang berpikir…";$("#notice").textContent="Menghubungi model AI. Kuota gratis dapat memiliki batas.";
+ try{
+ const body={system_instruction:{parts:[{text:prompts[$("#roleSelect").value]+" Gaya jawaban: "+$("#style").value+". Jawaban harus siap disalin ke WhatsApp jika konteksnya percakapan pelanggan."}]},contents:[{role:"user",parts:[{text:prompt}]}],generationConfig:{temperature:0.6,maxOutputTokens:1200}};
+ const url="https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent";
+ const res=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":apiKey},body:JSON.stringify(body)});
+ const data=await res.json();if(!res.ok)throw new Error(data.error?.message||"Permintaan AI gagal ("+res.status+").");
+ const answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||"").join("").trim();if(!answer)throw new Error("Model tidak mengembalikan teks. Coba model lain atau periksa kuota.");
+ lastAnswer=answer;$("#result").textContent=answer;$("#result").classList.remove("muted");$("#resultRole").textContent=labels[$("#roleSelect").value];$("#copy").disabled=false;$("#share").disabled=false;$("#notice").textContent="Jawaban berhasil dibuat. Periksa isinya sebelum dikirim.";
+ let hist=JSON.parse(localStorage.getItem("aqagen_history")||"[]");hist.unshift({role:labels[$("#roleSelect").value],question:prompt,answer,time:new Date().toLocaleString("id-ID")});localStorage.setItem("aqagen_history",JSON.stringify(hist.slice(0,30)));
+ }catch(e){$("#notice").textContent=e.message;$("#notice").className="hint error";}
+ finally{$("#generate").disabled=false;$("#generate").textContent="✦ Buat jawaban AI";}
+};
+$("#copy").onclick=async()=>{try{await navigator.clipboard.writeText(lastAnswer);$("#notice").textContent="Jawaban disalin. Tempel di WhatsApp Business.";}catch(e){$("#notice").textContent="Tidak dapat menyalin otomatis. Tekan lama teks hasil lalu salin.";}};
+$("#share").onclick=()=>{const text=encodeURIComponent(lastAnswer);window.open("https://wa.me/?text="+text,"_blank","noopener");};
+$("#clear").onclick=()=>{$("#context").value="";$("#result").textContent="Hasil jawaban akan muncul di sini.";lastAnswer="";$("#copy").disabled=true;$("#share").disabled=true;};
+function renderHistory(){let h=JSON.parse(localStorage.getItem("aqagen_history")||"[]");$("#historyList").innerHTML=h.length?h.map(x=>`<div class="history-item"><span class="tag">${escapeHtml(x.role)} • ${escapeHtml(x.time)}</span><p>${escapeHtml(x.question.slice(0,150))}</p><details><summary>Lihat jawaban</summary><p style="white-space:pre-wrap">${escapeHtml(x.answer)}</p><button class="btn" onclick="navigator.clipboard.writeText(${JSON.stringify(x.answer).replace(/</g,"\\u003c")})">Salin</button></details></div>`).join(""):"<p class='muted'>Belum ada riwayat.</p>";}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+$("#clearHistory").onclick=()=>{if(confirm("Hapus semua riwayat lokal?")){localStorage.removeItem("aqagen_history");renderHistory();}};
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script></body></html>
